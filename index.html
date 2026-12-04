@@ -5,46 +5,65 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Growth School Assignment · Agent Skills Tutorial · Rishit Manchhani</title>
 <meta name="description" content="Growth School assignment by Rishit Manchhani: a tutorial on Agent Skills, what's inside one and how AI uses it. Video, Instagram script, process and references.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
   :root {
-    --bg: #FAFAF7;
-    --card: #FFFFFF;
-    --ink: #1A1D21;
-    --muted: #5F6670;
-    --line: #E6E4DE;
-    --accent: #1F6F5C;
-    --accent-soft: #E8F2EE;
-    --radius: 14px;
+    --base: #F7FBF8;
+    --mint: #CDEFD9;
+    --sky: #D6E9FB;
+    --peach: #FFE3D3;
+    --lilac: #E9E1FB;
+    --card: rgba(255, 255, 255, .74);
+    --ink: #16211C;
+    --muted: #55645C;
+    --line: rgba(22, 33, 28, .10);
+    --accent: #1F7A5C;
+    --accent-soft: #E1F3EA;
+    --radius: 16px;
+    --serif: "Fraunces", Georgia, "Times New Roman", serif;
+    --sans: "Manrope", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
   }
   * { box-sizing: border-box; margin: 0; padding: 0; }
   html { scroll-behavior: smooth; }
-  body { background: var(--bg); color: var(--ink); font: 17px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, "Helvetica Neue", Arial, sans-serif; -webkit-font-smoothing: antialiased; }
+  body { color: var(--ink); font: 17px/1.7 var(--sans); -webkit-font-smoothing: antialiased; min-height: 100vh;
+    background-color: var(--base);
+    background-image:
+      radial-gradient(42rem 32rem at 8% 2%, var(--mint) 0%, transparent 70%),
+      radial-gradient(38rem 30rem at 95% 6%, var(--sky) 0%, transparent 70%),
+      radial-gradient(34rem 28rem at 88% 52%, var(--peach) 0%, transparent 70%),
+      radial-gradient(40rem 32rem at 4% 78%, var(--lilac) 0%, transparent 70%),
+      radial-gradient(36rem 28rem at 70% 100%, var(--mint) 0%, transparent 70%);
+    background-attachment: fixed; }
   a { color: var(--accent); text-underline-offset: 3px; }
   a:hover { text-decoration-thickness: 2px; }
   .wrap { max-width: 1040px; margin: 0 auto; padding: 0 24px; }
 
 
   header { padding: 88px 0 8px; text-align: center; }
-  h1 { font-size: clamp(34px, 5.4vw, 56px); line-height: 1.1; letter-spacing: -.03em; font-weight: 800; max-width: 900px; margin: 0 auto; }
-  .sub { font-size: clamp(20px, 2.4vw, 26px); color: var(--muted); margin-top: 14px; }
+  h1 { font-family: var(--serif); font-optical-sizing: auto; font-size: clamp(38px, 6vw, 68px); line-height: 1.06; letter-spacing: -.02em; font-weight: 600; max-width: 920px; margin: 0 auto; text-wrap: balance; }
+  .sub { font-family: var(--serif); font-style: italic; font-weight: 500; font-size: clamp(22px, 2.6vw, 30px); color: var(--accent); margin-top: 14px; }
   .intro { max-width: 620px; margin: 28px auto 0; font-size: 17px; color: var(--muted); }
-  .topic { margin-top: 26px; text-align: center; font-size: 24px; font-weight: 700; letter-spacing: -.01em; }
-  .topic span { display: block; font-size: 12.5px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--accent); margin-bottom: 4px; }
+  .topic { margin-top: 28px; text-align: center; font-family: var(--serif); font-size: 30px; font-weight: 600; letter-spacing: -.01em; }
+  .topic span { display: block; font-family: var(--sans); font-size: 14px; font-weight: 600; letter-spacing: 0; color: var(--muted); margin-bottom: 2px; }
 
   .video { margin: 36px auto 12px; max-width: 960px; }
-  .frame { position: relative; padding-top: 56.25%; border-radius: var(--radius); overflow: hidden; background: #111; box-shadow: 0 1px 2px rgba(0,0,0,.06), 0 18px 48px rgba(26, 29, 33, .14); }
+  .frame { position: relative; padding-top: 56.25%; border-radius: var(--radius); overflow: hidden; background: #111; box-shadow: 0 2px 4px rgba(22,33,28,.06), 0 24px 60px rgba(31, 122, 92, .18); border: 6px solid rgba(255,255,255,.85); }
   .frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
   .video-links { display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; margin-top: 18px; }
-  .btn { display: inline-flex; align-items: center; gap: 8px; padding: 10px 16px; border-radius: 10px; font-size: 15px; font-weight: 600; text-decoration: none; border: 1px solid var(--line); background: var(--card); color: var(--ink); }
+  .btn { font-family: var(--sans); display: inline-flex; align-items: center; gap: 8px; padding: 10px 16px; border-radius: 10px; font-size: 15px; font-weight: 600; text-decoration: none; border: 1px solid var(--line); background: var(--card); color: var(--ink); }
   .btn:hover { border-color: var(--ink); }
-  .btn.primary { background: var(--ink); color: #fff; border-color: var(--ink); }
+  .btn.primary { background: var(--accent); color: #fff; border-color: var(--accent); }
+  .btn.primary:hover { background: #17644B; }
+  a:focus-visible, .btn:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 10px; }
 
   section { padding: 56px 0 8px; scroll-margin-top: 72px; }
-  h2 { font-size: 28px; letter-spacing: -.02em; line-height: 1.2; margin-bottom: 8px; }
+  h2 { font-family: var(--serif); font-size: 36px; font-weight: 600; letter-spacing: -.015em; line-height: 1.15; margin-bottom: 10px; }
   .lead { color: var(--muted); margin-bottom: 24px; max-width: 720px; }
-  h3 { font-size: 18px; margin: 28px 0 10px; }
+  h3 { font-size: 17px; font-weight: 700; margin: 30px 0 12px; }
 
-  .card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 28px; }
+  .card { background: var(--card); border: 1px solid rgba(255,255,255,.9); border-radius: var(--radius); padding: 28px; backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); box-shadow: 0 1px 2px rgba(22,33,28,.04), 0 10px 30px rgba(22,33,28,.06); }
   .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
   @media (max-width: 900px) { .grid { grid-template-columns: repeat(2, 1fr); } }
   @media (max-width: 560px) { .grid { grid-template-columns: 1fr; } }
@@ -55,19 +74,19 @@
 
   table { width: 100%; border-collapse: collapse; font-size: 15.5px; }
   th, td { text-align: left; vertical-align: top; padding: 14px 12px; border-bottom: 1px solid var(--line); }
-  th { font-size: 12.5px; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); font-weight: 700; }
+  th { font-size: 14px; color: var(--muted); font-weight: 700; }
   td.t { white-space: nowrap; font-weight: 700; color: var(--accent); font-variant-numeric: tabular-nums; }
   td q { quotes: "“" "”"; }
   tr:last-child td { border-bottom: 0; }
 
   .hooks { list-style: none; display: grid; gap: 10px; }
-  .hooks li { background: var(--card); border: 1px solid var(--line); border-left: 3px solid var(--accent); border-radius: 10px; padding: 12px 16px; }
-  .note { background: var(--accent-soft); border-radius: 10px; padding: 16px 18px; font-size: 15.5px; }
+  .hooks li { background: var(--card); backdrop-filter: blur(10px); border: 1px solid rgba(255,255,255,.9); border-left: 3px solid var(--accent); border-radius: 10px; padding: 12px 16px; }
+  .note { background: rgba(225, 243, 234, .85); border-radius: 10px; padding: 16px 18px; font-size: 15.5px; }
   .tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
-  .tags span { font-size: 14px; background: var(--card); border: 1px solid var(--line); border-radius: 999px; padding: 4px 12px; color: var(--muted); }
+  .tags span { font-size: 14px; background: var(--card); border: 1px solid rgba(255,255,255,.9); border-radius: 999px; padding: 4px 12px; color: var(--muted); }
 
   ol.steps { list-style: none; counter-reset: s; display: grid; gap: 12px; }
-  ol.steps li { counter-increment: s; position: relative; background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 16px 18px 16px 62px; }
+  ol.steps li { counter-increment: s; position: relative; background: var(--card); backdrop-filter: blur(10px); border: 1px solid rgba(255,255,255,.9); border-radius: 12px; padding: 16px 18px 16px 62px; }
   ol.steps li::before { content: counter(s); position: absolute; left: 18px; top: 15px; width: 30px; height: 30px; border-radius: 50%; background: var(--accent); color: #fff; font-weight: 700; font-size: 14px; display: grid; place-items: center; }
   ol.steps b { display: block; }
   ol.steps span { color: var(--muted); font-size: 15.5px; }
@@ -75,9 +94,9 @@
   ul.refs { list-style: none; }
   ul.refs li { padding: 14px 0; border-bottom: 1px solid var(--line); display: grid; grid-template-columns: 170px 1fr; gap: 16px; }
   ul.refs li:last-child { border-bottom: 0; }
-  ul.refs .src { font-size: 13px; font-weight: 700; color: var(--muted); text-transform: uppercase; letter-spacing: .06em; padding-top: 2px; }
+  ul.refs .src { font-size: 14px; font-weight: 600; color: var(--muted); padding-top: 1px; }
 
-  footer { margin-top: 72px; padding: 32px 0 48px; border-top: 1px solid var(--line); color: var(--muted); font-size: 15px; text-align: center; }
+  footer { margin-top: 72px; padding: 32px 0 48px; border-top: 1px solid var(--line); font-family: var(--sans); color: var(--muted); font-size: 15px; text-align: center; }
 
   @media (max-width: 720px) {
     header { padding-top: 56px; }
@@ -86,7 +105,7 @@
     thead { display: none; }
     tr { border-bottom: 1px solid var(--line); padding: 10px 0; }
     td { border: 0; padding: 4px 0; }
-    td[data-l]::before { content: attr(data-l); display: block; font-size: 12px; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); font-weight: 700; }
+    td[data-l]::before { content: attr(data-l); display: block; font-size: 13px; color: var(--muted); font-weight: 700; }
     ul.refs li { grid-template-columns: 1fr; gap: 2px; }
   }
 </style>
