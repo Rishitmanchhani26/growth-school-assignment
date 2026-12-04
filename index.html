@@ -68,7 +68,12 @@
   .btn.primary:hover { background: #17644B; }
   a:focus-visible, .btn:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 10px; }
 
-  section { padding: 56px 0 8px; scroll-margin-top: 72px; }
+  section { max-width: 960px; margin: 0 auto; padding: 44px 0 8px; scroll-margin-top: 24px; }
+  .divider { max-width: 960px; margin: 72px auto 0; display: flex; align-items: center; gap: 16px; }
+  .divider::before, .divider::after { content: ""; flex: 1; height: 1px; background: linear-gradient(to right, transparent, rgba(31, 122, 92, .38)); }
+  .divider::after { background: linear-gradient(to left, transparent, rgba(31, 122, 92, .38)); }
+  .divider span { width: 9px; height: 9px; background: var(--accent); transform: rotate(45deg); border-radius: 2px; box-shadow: 0 0 0 5px rgba(31, 122, 92, .12); }
+  @media (max-width: 640px) { .divider { margin-top: 52px; } }
   h2 { font-family: var(--serif); font-size: 36px; font-weight: 600; letter-spacing: -.015em; line-height: 1.15; margin-bottom: 10px; }
   .lead { color: var(--muted); margin-bottom: 24px; max-width: 720px; }
   h3 { font-size: 17px; font-weight: 700; margin: 30px 0 12px; }
@@ -147,6 +152,8 @@
   </div>
 
 
+  <div class="divider" aria-hidden="true"><span></span></div>
+
   <section id="instagram">
     <h2>Instagram Reel script</h2>
     <div class="card" style="padding:8px 20px; margin-top:20px">
@@ -171,6 +178,8 @@
     <div class="note">Here's the KBC game skill 🎉 github.com/Rishitmanchhani26/event-anchor-games-skill. Download the ZIP, then in Claude go to Plugins → + → Upload. Then type "KBC game, 4 teams" and you're done.</div>
   </section>
 
+  <div class="divider" aria-hidden="true"><span></span></div>
+
   <section id="process">
     <h2>The process I followed</h2>
     <p class="lead">Official sources first, then hands-on building and testing, then a look at existing content to find the gap my video fills.</p>
@@ -185,6 +194,8 @@
       <li><b>Used Claude as a learning assistant</b><span>Used Claude to explain concepts and draft materials, and checked its explanations against the official sources.</span></li>
     </ol>
   </section>
+
+  <div class="divider" aria-hidden="true"><span></span></div>
 
   <section id="references">
     <h2>References</h2>
